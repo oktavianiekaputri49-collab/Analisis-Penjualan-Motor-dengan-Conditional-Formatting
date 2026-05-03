@@ -1,0 +1,33 @@
+📊 Analisis Penjualan Motor dengan Conditional Formatting
+Deskripsi
+Proyek ini berfokus pada analisis data penjualan motor menggunakan Microsoft Excel dengan memanfaatkan fitur Conditional Formatting berbasis formula untuk menyoroti data tertentu agar lebih mudah dipahami secara visual.
+
+Dataset
+Data terdiri dari:
+Nomor
+Bulan
+Merek motor
+Area penjualan
+Jumlah penjualan
+
+Tools & Teknik yang Digunakan
+Microsoft Excel
+Conditional Formatting (Use a formula to determine)
+Pengolahan dan penyusunan data
+Visualisasi data sederhana
+
+Hasil
+Data penjualan lebih mudah dianalisis secara visual
+Pola penjualan berdasarkan bulan dan area dapat terlihat
+Data penting dapat disorot dengan jelas menggunakan format warna
+
+Tujuan Proyek
+Melatih penggunaan Conditional Formatting di Excel
+Memahami visualisasi data sederhana
+Mengidentifikasi pola dalam data penjualan
+
+Insight
+Conditional Formatting membantu mempercepat proses analisis dengan menampilkan informasi penting secara visual tanpa perlu perhitungan yang kompleks.
+
+Penutup
+Proyek ini merupakan latihan dasar dalam analisis dan visualisasi data menggunakan Microsoft Excel sebagai bagian dari pengembangan skill di bidang data.
